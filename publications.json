@@ -1,0 +1,91 @@
+[
+  {
+    "id": "chime",
+    "title": "The NJU-AALAB Systems for the CHiME-9 MCoRec Challenge",
+    "authors": "Zeyan Song, Yushi Wang, Jing Lu",
+    "venue": "CHiME 2026",
+    "group": "lead",
+    "url": "https://www.isca-archive.org/chime_2026/song26_chime.html",
+    "summary": "An audio-visual system for transcribing highly overlapping speech and grouping utterances into conversations. The approach combines overlap-aware data simulation with language-model-based conversation clustering and transcript correction.",
+    "nodes": [
+      "Overlapping speech",
+      "Audio-visual ASR",
+      "Conversation clustering"
+    ]
+  },
+  {
+    "id": "smartglasses",
+    "title": "Frontend-Assisted Large Audio-Language Models for SLT2026 SmartGlasses Challenge",
+    "authors": "Yushi Wang, Zeyan Song, Xiaobin Rong, Chengwei Liu, Jun Gao, Jing Lu",
+    "venue": "SLT 2026",
+    "group": "lead",
+    "url": "https://arxiv.org/abs/2610.13282",
+    "summary": "A study of speech frontends and large audio-language models for time-stamped, speaker-attributed transcription on AI glasses. Guided source separation and learned separation improve validation performance under overlap, noise, and far-field conditions.",
+    "nodes": [
+      "Egocentric audio",
+      "Speech frontend",
+      "Audio-language model"
+    ]
+  },
+  {
+    "id": "gap",
+    "title": "GAP-URGENet: A Generative-Predictive Fusion Framework for Universal Speech Enhancement",
+    "authors": "Xiaobin Rong, Yushi Wang, Zheng Wang, Jing Lu",
+    "venue": "ICASSP 2026",
+    "group": "lead",
+    "url": "https://ieeexplore.ieee.org/document/11463702",
+    "summary": "A fusion framework that combines representation-domain generative restoration with spectrogram-domain predictive enhancement. A post-processing module merges their complementary outputs and extends bandwidth to improve speech quality across diverse distortions.",
+    "nodes": [
+      "Degraded speech",
+      "Generative + predictive",
+      "Fusion & restoration"
+    ],
+    "code": "https://github.com/Xiaobin-Rong/gap-urgenet",
+    "demo": "https://xiaobin-rong.github.io/gap-urgenet_demo/"
+  },
+  {
+    "id": "unipase",
+    "title": "UniPASE: A Generative Model for Universal Speech Enhancement With High Fidelity and Low Hallucinations",
+    "authors": "Xiaobin Rong, Zheng Wang, Yushi Wang, Jun Gao, Jing Lu",
+    "venue": "IEEE TASLP \u00b7 2026",
+    "group": "collab",
+    "url": "https://ieeexplore.ieee.org/abstract/document/11623466",
+    "summary": "A universal enhancement model that restores linguistically faithful phonetic representations with DeWavLM-Omni. An acoustic adapter, neural vocoder, and PostNet reconstruct high-fidelity speech while accommodating multiple input and output sampling rates.",
+    "nodes": [
+      "DeWavLM-Omni",
+      "Adapter & vocoder",
+      "High-fidelity speech"
+    ],
+    "code": "https://github.com/Xiaobin-Rong/unipase",
+    "demo": "https://xiaobin-rong.github.io/unipase_demo/"
+  },
+  {
+    "id": "aed",
+    "title": "Attention-Based Encoder-Decoder Target-Speaker Voice Activity Detection for Robust Speaker Diarization",
+    "authors": "Zeyan Song, Tianyi Tan, Yushi Wang, Zheng Wang, Jing Lu",
+    "venue": "ICASSP 2026",
+    "group": "collab",
+    "url": "https://ieeexplore.ieee.org/document/11464003",
+    "summary": "An attention-based encoder-decoder approach to target-speaker voice activity detection for robust speaker diarization. The model uses speech features and speaker information to estimate when each target speaker is active.",
+    "nodes": [
+      "Speech & speaker cues",
+      "Attention encoder-decoder",
+      "Speaker activity"
+    ],
+    "code": "https://github.com/Clovermax/AED-TSVAD"
+  },
+  {
+    "id": "ts",
+    "title": "TS-URGENet: A Three-stage Universal Robust and Generalizable Speech Enhancement Network",
+    "authors": "Xiaobin Rong, Dahan Wang, Qinwen Hu, Yushi Wang, Yuxiang Hu, Jing Lu",
+    "venue": "Interspeech 2025",
+    "group": "collab",
+    "url": "https://www.isca-archive.org/interspeech_2025/rong25_interspeech.html",
+    "summary": "A three-stage enhancement network that fills missing speech, separates speech from interference, and restores degraded details. Its stages address packet loss, noise, reverberation, clipping, limited bandwidth, and codec artifacts.",
+    "nodes": [
+      "Filling",
+      "Separation",
+      "Restoration"
+    ]
+  }
+]
