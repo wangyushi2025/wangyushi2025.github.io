@@ -37,3 +37,5 @@ The cropped figures remain attributable to their respective papers and authors; 
 - Advisor profile: https://acoustics.nju.edu.cn/rydw/szgk/js/lj/index.html
 - NJU-AALab: Audio Acoustics Laboratory; official NJU feature (not a standalone lab homepage): https://physics.nju.edu.cn/xwdt/xwdtyjcgbdzdhdhj/20260702/i400051.html
 - Lab membership and advisor relationship: supplied by Yushi Wang.
+
+- WeChat QR image: supplied by Yushi Wang for public contact; stored unchanged as assets/wechat-qr.webp.

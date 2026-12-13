@@ -15,3 +15,15 @@
 .affiliation-links a:hover{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:1100px) and (min-width:761px){.profile-intro{gap:18px}.profile-photo{width:100px;height:134px;flex-basis:100px}}
 @media(max-width:520px){.profile-intro{display:grid;grid-template-columns:1fr 84px;gap:16px}.profile-photo{grid-column:2;grid-row:1;width:84px;height:112px}.profile-copy{display:contents}.profile-intro .intro{grid-column:1;grid-row:1}.profile-contact,.affiliation-links{grid-column:1/-1;margin-top:0}.profile-contact{gap:6px 10px;padding:11px 12px}.profile-contact a{font-size:14px}}
+
+/* WeChat contact card. */
+.contact-copy{min-width:0}
+.contact-copy .contact-email{display:inline-block;margin-top:16px;font-size:16px;font-weight:600}
+.wechat-contact{margin:0;flex:0 0 180px;width:180px;padding:8px 8px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;text-align:center;scroll-margin-top:24px}
+.wechat-contact a{display:block}
+.wechat-contact img{display:block;width:100%;height:auto}
+.wechat-contact figcaption{font-size:12px;line-height:1.6;color:var(--muted)}
+.wechat-contact figcaption strong{display:block;color:var(--purple);font-size:14px}
+.wechat-contact figcaption span{display:block}
+@media(max-width:1100px){.contact{flex-direction:row;align-items:center}}
+@media(max-width:600px){.contact{flex-direction:column;align-items:flex-start;gap:24px}.contact-copy .contact-email{font-size:15px}.wechat-contact{flex-basis:auto}}
