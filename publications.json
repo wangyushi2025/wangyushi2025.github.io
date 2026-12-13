@@ -11,7 +11,8 @@
       "Enrollment + mixture",
       "PEMA-adapted SFM",
       "Frozen LLM transcription"
-    ]
+    ],
+    "code": "https://github.com/wangyushi2025/FAME"
   },
   {
     "id": "chime",
