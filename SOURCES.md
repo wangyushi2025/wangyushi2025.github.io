@@ -9,7 +9,7 @@ Checked on 10 December 2026. Challenge ranks and first / co-first author groupin
 | SLT2026 SmartGlasses | https://arxiv.org/abs/2610.13282 | Figure 1, page 1 of the arXiv PDF |
 | GAP-URGENet | https://arxiv.org/abs/2604.01832 | Figure 1, page 2 of the arXiv PDF |
 | UniPASE | https://arxiv.org/abs/2604.14606 | Figure 1, page 3 of the arXiv PDF, current version |
-| AED-TSVAD | https://www.cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=17998&bare=1 and https://github.com/Clovermax/AED-TSVAD | See the caption in the page |
+| AED-TSVAD | https://www.cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=17998&bare=1 and https://github.com/Clovermax/AED-TSVAD | Figure 1, page 2 of the author-supplied IEEE PDF (DOI: 10.1109/ICASSP55912.2026.11464003), extracted to assets/aed.png |
 | TS-URGENet | https://www.isca-archive.org/interspeech_2025/rong25_interspeech.html | Figure 1, page 2 of the ISCA PDF |
 
 The cropped figures remain attributable to their respective papers and authors; no new license is asserted over them. Retained SVGs are original editable conceptual overviews, not reproductions of paper figures.
