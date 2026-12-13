@@ -4,6 +4,7 @@ Checked on 10 December 2026. Challenge ranks and first / co-first author groupin
 
 | Paper | Metadata / text | Figure |
 | --- | --- | --- |
+| FAME | https://arxiv.org/abs/2612.17066 (checked 13 December 2026) | Original conceptual overview in assets/fame.svg; not a paper figure |
 | CHiME-9 MCoRec | https://www.isca-archive.org/chime_2026/song26_chime.html | Figure 1, page 1 of the linked ISCA paper |
 | SLT2026 SmartGlasses | https://arxiv.org/abs/2610.13282 | Figure 1, page 1 of the arXiv PDF |
 | GAP-URGENet | https://arxiv.org/abs/2604.01832 | Figure 1, page 2 of the arXiv PDF |

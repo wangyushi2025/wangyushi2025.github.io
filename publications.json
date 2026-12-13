@@ -1,5 +1,19 @@
 [
   {
+    "id": "fame",
+    "title": "Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention",
+    "authors": "Yushi Wang, Xiaobin Rong, Zeyan Song, Jun Gao, Jing Lu",
+    "venue": "arXiv · 2026",
+    "group": "lead",
+    "url": "https://arxiv.org/abs/2612.17066",
+    "summary": "FAME adapts pretrained speech foundation models for target-speaker ASR with a frozen language model decoder. Its parameter-free PEMA mechanism prepends enrollment frames to mixture frames and reuses pretrained self-attention for speaker conditioning. Comparisons across four backbones highlight the benefits of adapting pretrained speech modeling capabilities, with WavLM performing best among the evaluated models.",
+    "nodes": [
+      "Enrollment + mixture",
+      "PEMA-adapted SFM",
+      "Frozen LLM transcription"
+    ]
+  },
+  {
     "id": "chime",
     "title": "The NJU-AALAB Systems for the CHiME-9 MCoRec Challenge",
     "authors": "Zeyan Song, Yushi Wang, Jing Lu",
@@ -47,7 +61,7 @@
     "id": "unipase",
     "title": "UniPASE: A Generative Model for Universal Speech Enhancement With High Fidelity and Low Hallucinations",
     "authors": "Xiaobin Rong, Zheng Wang, Yushi Wang, Jun Gao, Jing Lu",
-    "venue": "IEEE TASLP \u00b7 2026",
+    "venue": "IEEE TASLP · 2026",
     "group": "collab",
     "url": "https://ieeexplore.ieee.org/abstract/document/11623466",
     "summary": "A universal enhancement model that restores linguistically faithful phonetic representations with DeWavLM-Omni. An acoustic adapter, neural vocoder, and PostNet reconstruct high-fidelity speech while accommodating multiple input and output sampling rates.",
